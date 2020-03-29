@@ -1,3 +1,5 @@
+**[Solutions state of the art](state-of-the-art)**
+
 **[Clinical](clinical)**
 
 **[UX team](ux)**
@@ -11,3 +13,7 @@
 **Mechanical**
   * [Stand](stand)
   * [Alignment](alignment)
+
+**[Components](components)**
+
+**[Others](others)**
