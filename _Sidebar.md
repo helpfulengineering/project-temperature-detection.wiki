@@ -8,7 +8,9 @@
   * [Sensors](sensors)
   * [Controller](controller)
 
-**[Software](software)**
+**Software**
+  * [Setup environment](setupdev)
+  * [Main principles](principles)
 
 **Mechanical**
   * [Stand](stand)
