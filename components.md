@@ -55,5 +55,3 @@ A good overview: https://www.youtube.com/watch?v#xre5y_jYn8c
 * 3D printed 
 * wood
 * laser cut
-
-[Go back to main page](../README.md)
