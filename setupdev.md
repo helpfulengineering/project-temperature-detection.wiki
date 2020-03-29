@@ -17,4 +17,3 @@
 * Download temperature_detection code from the [project page](https://github.com/helpfulengineering/project-temperature-detection) and unzip it
 * Open the folder `temperature_detection_project` with VSC
 
-[Go back to main page](../README.md)
