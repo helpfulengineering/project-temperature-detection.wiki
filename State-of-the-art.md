@@ -8,4 +8,6 @@
 ## Ready to build complete solutions 
 
 ## Complete Solutions under development 
-[Singapore Raspberry Pi system](https://www.youtube.com/watch?v#GeM9phUWgck&t#102s)
+* [Singapore Raspberry Pi system](https://www.youtube.com/watch?v#GeM9phUWgck&t#102s)
+
+* [No-Touch-IR-Thermometer](https://github.com/MakeInBelgium/No-Touch-IR-Thermometer)
