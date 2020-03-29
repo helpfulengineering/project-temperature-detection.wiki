@@ -1,0 +1,1 @@
+![](https://github.com/helpfulengineering/project-temperature-detection/raw/master/documentation/images/Temperature%20check%20software%20algorithm.png)
