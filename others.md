@@ -11,5 +11,3 @@ What to consider to not spread the disease due to people using the device
 references for testing
 * other thermometers 
 * building a reference surface
-
-[Go back to main page](../README.md)
