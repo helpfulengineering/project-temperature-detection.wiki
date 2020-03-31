@@ -7,7 +7,7 @@
 **Electronics**
   * [Sensors](sensors)
   * [Controller](controller)
-  * [Schematics](Schematics0
+  * [Schematics](Schematics)
 
 **Software**
   * [Setup environment](setupdev)
