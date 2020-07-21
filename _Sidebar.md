@@ -1,5 +1,7 @@
 **[Solutions state of the art](state-of-the-art)**
 
+**[Instructions](instructions)**
+
 **[Clinical](clinical)**
 
 **[UX team](ux)**
