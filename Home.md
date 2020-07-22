@@ -1,11 +1,9 @@
-Welcome to the project-temperature-detection wiki!
+Welcome to the project-temperature-detection wiki! This product is designed to be a low cost, automatic fever detector for stores, schools, and workplaces.
 
-The goal of the wiki is to store the project documentation in progress.
+The content in this wiki is an open source design package created by a group within the Helpful Engineering non-profit organization. The Slack channel #project-temperature-detection within Helpful Engineering is the primary source of communication for this team. Our goal is that this serves as a starting point for other designers to build, modify, and improve, and ultimately deploy many devices to fight Covid-19.
 
-Here is the main high level resources of the project:
+Disclaimers:
+*This product has been built and tested, but may have design bugs.
+*This product is not medically certified at this time.
+*The efficacy of a temperature sensing device depends on the environment in which it is used. The best practice is to use these devices in a climate controlled room, and to allow people to equilibrate to room temperature for a short time before measuring. While individual body temperatures vary, it is still possible to detect a person with a fever if appropriate measures are taken with calibration and use. The most robust detection is to use multiple screening methods together.
 
-* Slack [#project-temperature-detection](https://app.slack.com/client/TUTSYURT3/CVCEV2V0V/thread/CV96HC6DN-1584885987.479600)
-
-* [Google drive folder (HE)](https://drive.google.com/drive/folders/13CsrQbCAHbybXQX-iEtXCzyVDZA0lxDV)
-
-* [Requirement matrix](https://docs.google.com/spreadsheets/d/1WCxWA9iMirM3trgbzQwg5iRc77yom9bw77xsTCHrSjo/edit#gid=0)
